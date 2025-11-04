@@ -1,0 +1,1 @@
+<h3><strong>Footer</strong></h3>

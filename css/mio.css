@@ -1,0 +1,64 @@
+/* Header con sfondo blu, bordi arrotondati e ombra */
+.container > header [class*="row 1"] .col-sm-12 {
+    background-color: #3498db !important;
+    border-radius: 10px !important;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2) !important;
+    margin: 10px 0 !important;
+    padding: 35px !important;
+    min-height: 120px;
+}
+
+/* Colore del testo bianco nell'header e testo più grande */
+.container > header [class*="row 1"] .col-sm-12 h1,
+.container > header [class*="row 1"] .col-sm-12 h1 strong,
+.container > header [class*="row 1"] .col-sm-12 * {
+    color: white !important;
+    margin: 0 !important;
+    font-size: 2.5rem !important;
+}
+
+/* Footer con sfondo grigio, bordi arrotondati e ombra */
+.container > footer .bg-dark {
+    background-color: #7f8c8d !important;
+    border-radius: 10px !important;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2) !important;
+    margin: 10px 0 !important;
+}
+
+/* Assicura che l'header e footer non arrivino ai bordi */
+.container {
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+/* STILI PER IL FORM POST */
+.col-sm-9 form {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Gruppo per ogni campo del form */
+.col-sm-9 .form-group {
+    margin-bottom: 20px;
+    text-align: left;
+    display: flex;
+    align-items: center;
+}
+
+/* Stile per le label AFFIANCATI ai campi */
+.col-sm-9 form label {
+    display: inline-block !important;
+    margin-bottom: 0 !important;
+    font-weight: bold !important;
+    width: 100px;
+    margin-right: 15px;
+}
+
+/* Effetto hover sul pulsante */
+.col-sm-9 form input[type="submit"]:hover {
+    background-color: #0056b3 !important;
+}
+

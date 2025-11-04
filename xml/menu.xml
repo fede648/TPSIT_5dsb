@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<menu>
+  <piatto>
+    <nome>pizza</nome>
+    <tipologia>rossa</tipologia>
+    <descrizione>capperi+mozzarella</descrizione>
+    <prezzo>12.4</prezzo>
+    <vegetariano>si</vegetariano>
+    <vegano>no</vegano>
+  </piatto>
+  <piatto>
+    <nome>fgd</nome>
+    <tipologia>df</tipologia>
+    <descrizione>gfd</descrizione>
+    <prezzo>54</prezzo>
+    <vegetariano>si</vegetariano>
+    <vegano>no</vegano>
+  </piatto>
+</menu>
